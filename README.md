@@ -6,7 +6,7 @@ RK4_OrbitalSimulation
 RK4_OrbitalSimulation is an interactive Python physics simulation that models 2D gravitational orbital mechanics around Earth using the 4th-order Runge-Kutta (RK4) numerical integration method. You enter a custom launch velocity through a tkinter interface, and the simulation plots the satellite's trajectory while tracking kinetic and gravitational potential energy at every step to check how accurate the model stays over time.
 
 # Why I Built It
-When we covered the gravitation topic in A-Level Physics, I found it really hard to picture what was actually happening in space from static textbook diagrams and equations alone. Building this simulation gave me a way to visualise how different launch velocities change an orbit's shape—and helped me see in real time how kinetic energy speeds up and slows down as a satellite moves closer to and further from Earth.
+When we covered the gravitation topic in A-Level Physics, I found it really hard to picture what was actually happening in space from static textbook diagrams and equations alone. Building this simulation gave me and other students in my class a way to visualise how different launch velocities change an orbit's shape—and helped me see in real time how kinetic energy speeds up and slows down as a satellite moves closer to and further from Earth.
 
 # Key Features
 • Interactive Launch GUI: Built with tkinter so you can test different initial launch velocities (m/s).
