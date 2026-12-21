@@ -18,6 +18,7 @@ When we covered the gravitation topic in A-Level Physics, I found it really hard
 1. Input Validation & Defensive Programming
 2. Simulation Launch Interface 
 3. Elliptical Trajectory & Energy Drift Evaluation
+4. RK4 vs Euler Stability 
 
 # Tech Stack
 • Language: Python 3
