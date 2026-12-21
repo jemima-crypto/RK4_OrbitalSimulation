@@ -16,7 +16,7 @@ When we covered the gravitation topic in A-Level Physics, I found it really hard
 
 # Simulation Results & Testing
 1. Input Validation & Defensive Programming
-2. Simulation Launch Interface (3000 m/s)
+2. Simulation Launch Interface 
 3. Elliptical Trajectory & Energy Drift Evaluation
 
 # Tech Stack
